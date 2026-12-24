@@ -290,6 +290,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/vaibhavisno-one/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vaibhavisno-one/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/vaibhavisno-one/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/vaibhavisno-one/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/vaibhavisno-one/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/vaibhavisno-one/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/vaibhavisno-one/leetcode/tree/master/0509-fibonacci-number) |
@@ -637,4 +638,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vaibhavisno-one/leetcode/tree/master/0020-valid-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vaibhavisno-one/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
