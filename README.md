@@ -1,5 +1,5 @@
-# leetcode
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub](https://github.com/QasimWani/LeetHub)
+# DSA
+Collection of  questions practiced by me on codeforces and leetcode
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
