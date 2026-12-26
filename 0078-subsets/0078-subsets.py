@@ -1,16 +1,23 @@
 class Solution:
-    def subsets(self, nums: List[int]) -> List[List[int]]:
+    def subsets(self, nums: list[int]) -> list[list[int]]:
         result=[]
 
-        def bck(start, current):
-            result.append(current.copy())
+        def bck(index,path):
+            if index==len(nums):
+                result.append(path[:])
 
-            for i in range(start, len(nums)):
+                return
 
-                current.append(nums[i])
+            # path 1 ---include the number
 
-                bck(i+1,current)
-                current.pop()
+            path.append(nums[index])
+            bck(index+1,path)
+            path.pop()
+
+            # path 2 --- exclude teh number
+
+            bck(index+1,path)
+
 
         bck(0,[])
 
