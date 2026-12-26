@@ -63,6 +63,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [0022-generate-parentheses](https://github.com/vaibhavisno-one/leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/vaibhavisno-one/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/vaibhavisno-one/leetcode/tree/master/0047-permutations-ii) |
+| [0077-combinations](https://github.com/vaibhavisno-one/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/vaibhavisno-one/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/vaibhavisno-one/leetcode/tree/master/0090-subsets-ii) |
 ## Hash Table
