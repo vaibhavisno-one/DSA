@@ -39,6 +39,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [2833-furthest-point-from-origin](https://github.com/vaibhavisno-one/leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3174-clear-digits](https://github.com/vaibhavisno-one/leetcode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhavisno-one/leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/vaibhavisno-one/leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -316,6 +317,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [3871-count-commas-in-range-ii](https://github.com/vaibhavisno-one/leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vaibhavisno-one/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vaibhavisno-one/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/vaibhavisno-one/leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -505,6 +507,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [3360-stone-removal-game](https://github.com/vaibhavisno-one/leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhavisno-one/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/vaibhavisno-one/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vaibhavisno-one/leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
