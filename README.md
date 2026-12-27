@@ -235,6 +235,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vaibhavisno-one/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2295-replace-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vaibhavisno-one/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2974-minimum-number-game](https://github.com/vaibhavisno-one/leetcode/tree/master/2974-minimum-number-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vaibhavisno-one/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vaibhavisno-one/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/vaibhavisno-one/leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -358,6 +359,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vaibhavisno-one/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/vaibhavisno-one/leetcode/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
+| [2974-minimum-number-game](https://github.com/vaibhavisno-one/leetcode/tree/master/2974-minimum-number-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/vaibhavisno-one/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3842-toggle-light-bulbs](https://github.com/vaibhavisno-one/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
@@ -505,6 +507,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/vaibhavisno-one/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vaibhavisno-one/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/vaibhavisno-one/leetcode/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/vaibhavisno-one/leetcode/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/vaibhavisno-one/leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/vaibhavisno-one/leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -587,6 +590,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [1046-last-stone-weight](https://github.com/vaibhavisno-one/leetcode/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vaibhavisno-one/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/vaibhavisno-one/leetcode/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
 | ------- |
