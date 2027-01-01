@@ -239,6 +239,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [2053-kth-distinct-string-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/vaibhavisno-one/leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vaibhavisno-one/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vaibhavisno-one/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2295-replace-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vaibhavisno-one/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -371,6 +372,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vaibhavisno-one/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/vaibhavisno-one/leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/vaibhavisno-one/leetcode/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vaibhavisno-one/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/vaibhavisno-one/leetcode/tree/master/2974-minimum-number-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/vaibhavisno-one/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -405,6 +407,7 @@ Collection of  questions practiced by me on codeforces and leetcode
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vaibhavisno-one/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/vaibhavisno-one/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/vaibhavisno-one/leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vaibhavisno-one/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vaibhavisno-one/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Memoization
 |  |
