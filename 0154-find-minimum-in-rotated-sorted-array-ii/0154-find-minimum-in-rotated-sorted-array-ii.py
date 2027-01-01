@@ -3,22 +3,21 @@ class Solution:
 
 
         # here we can just first het hmap for all nums and get unique items adn then make an arr for bs
-        r={}
-        arr=[]
-        for num in nums:
-            r[num]=r.get(num,0)+1
+        # but this not optimal looping ofr hmap is just O(N) I could have done min() only 
+        
 
-        for k,v in r.items():
-            arr.append(k)
-
-        left,right=0,len(arr)-1
-
+        # to solve this i can just put an extra condition where i am checking that the right is equal to mid if yes then  decrease my right by 1  because it is sorted  arr so same num can be on both ends
+        
+        left,right=0,len(nums)-1
+        
         while(left<right):
             mid=(left+right)//2
 
-            if arr[mid]>arr[right]:
+            if nums[mid]>nums[right]:
                 left=mid+1
-            else:
+            elif nums[mid]<nums[right]:
                 right=mid
+            else:
+                right-=1
             
-        return arr[left]
+        return nums[left]
